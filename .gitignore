@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# XSSveil runtime data (never commit captured victim data / secrets)
+*.db
+blindxss.db
+*.log
+nohup.out
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
