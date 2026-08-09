@@ -1,5 +1,9 @@
 # XSSveil
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Python](https://img.shields.io/badge/python-3.9%2B-informational)
+![Status](https://img.shields.io/badge/use-authorized%20testing%20only-critical)
+
 **XSSveil** — an open-source blind XSS tool built on **interact.sh**. Sprays **per-field tokenized payloads** whose
 out-of-band callbacks go to **interact.sh**, then correlates each callback back
 to the exact injection point *and* the vulnerable URL where it executed.
